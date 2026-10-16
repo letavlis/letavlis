@@ -17,6 +17,7 @@ Meu foco atual está em aplicações reais e complexas:
 ### 📚 Estudos & Metodologias
 
 * 🎓 **Pós-Graduação:** Especialização em Desenvolvimento Ágil de Software.
+*  🎓 **Pós-Graduação:** Especialização em IoT - Internet das Coisas.
 * 🗂️ **Organização:** Adepta de [Semantic Commits](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716) para manter o histórico de código limpo e rastreável.
 
 ---
