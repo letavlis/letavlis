@@ -8,6 +8,8 @@ Sou desenvolvedora **Full Stack**, atualmente em **Curitiba**, atuando com **Mob
 
 Meu foco atual está em aplicações reais e complexas:
 
+* **💈 [Letify](https://letify.com.br) — Plataforma de Agendamento Online:**
+    * SaaS em produção para gestão de agenda e vitrine de agendamentos online voltado a barbearias, salões de beleza e manicures.
 * **🏢 Sistema de Gestão de Eventos e Reservas:**
     * Desenvolvendo uma solução completa para administração de locações.
     * *Foco técnico:* Controle de inventário, lógica de overbooking e gestão de permissões (Admin/Recepção).
